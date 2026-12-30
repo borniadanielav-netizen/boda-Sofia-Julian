@@ -1,0 +1,779 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f4eee6">
+<title>Sofía & Julián | Nuestra boda</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --cream: #f4eee6;
+  --paper: #fbf8f2;
+  --wine: #581d2a;
+  --wine2: #742d3a;
+  --ink: #342522;
+  --gold: #ad8952;
+  --muted: #87766d;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: Montserrat, sans-serif;
+  font-weight: 300;
+}
+
+button, a { font: inherit; }
+
+.page {
+  max-width: 520px;
+  margin: auto;
+  background: var(--paper);
+  overflow: hidden;
+  box-shadow: 0 0 50px #39231b12;
+}
+
+/* PORTADA */
+
+.hero {
+  min-height: 100svh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 48px 28px;
+  background: linear-gradient(
+    125deg,
+    #4d1724 0 34%,
+    #6a2734 34% 39%,
+    #f8f1e7 39% 100%
+  );
+  isolation: isolate;
+}
+
+.hero:before {
+  content: "";
+  position: absolute;
+  inset: 14px;
+  border: 1px solid #b99a6d;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.hero:after {
+  content: "";
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  border: 1px solid #b99a6d55;
+  border-radius: 50%;
+  right: -125px;
+  top: 9%;
+  box-shadow:
+    0 0 0 18px #b99a6d12,
+    0 0 0 38px #b99a6d0a;
+  z-index: -1;
+}
+
+.hero-card {
+  width: min(100%, 390px);
+  padding: 65px 22px 52px;
+  background: linear-gradient(
+    145deg,
+    #fffaf3f2,
+    #f2e5d8f2
+  );
+  position: relative;
+  box-shadow: 0 18px 60px #210b1245;
+  border: 1px solid #c3a477;
+  outline: 1px solid #c3a477;
+  outline-offset: 7px;
+}
+
+.hero-card:before {
+  content: "";
+  position: absolute;
+  inset: 13px;
+  border: 1px solid #c7ad8b;
+  pointer-events: none;
+}
+
+.eyebrow, .smallcaps {
+  font-size: 9px;
+  letter-spacing: .28em;
+  text-transform: uppercase;
+}
+
+.eyebrow {
+  color: var(--wine2);
+  margin-bottom: 30px;
+  letter-spacing: .38em;
+}
+
+.names {
+  font: clamp(52px, 13vw, 72px)/.83
+    "Cormorant Garamond", serif;
+  color: var(--wine);
+  font-weight: 400;
+  margin: 0;
+}
+
+.and {
+  display: block;
+  font: italic 34px "Great Vibes", cursive;
+  color: var(--gold);
+  margin: 12px 0;
+}
+
+.invite-line {
+  font-size: 9px;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  line-height: 2;
+  margin: 29px 0 20px;
+}
+
+.date {
+  font: 25px "Cormorant Garamond", serif;
+  letter-spacing: .12em;
+  color: var(--wine);
+}
+
+.date span {
+  display: block;
+  font: 9px Montserrat, sans-serif;
+  letter-spacing: .32em;
+  margin-top: 7px;
+}
+
+.place {
+  font-size: 9px;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  line-height: 2;
+  margin: 24px 0;
+}
+
+.pill {
+  display: inline-block;
+  text-decoration: none;
+  border: 1px solid var(--wine);
+  background: var(--wine);
+  color: #fff8ef;
+  padding: 13px 24px;
+  border-radius: 30px;
+  font-size: 9px;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  transition: .25s;
+}
+
+.pill:hover {
+  background: transparent;
+  color: var(--wine);
+}
+
+/* SECCIONES */
+
+.section {
+  padding: 74px 28px;
+  text-align: center;
+  position: relative;
+}
+
+.section.dark {
+  background: var(--wine);
+  color: #f8f0e7;
+}
+
+.section h2 {
+  font: 42px/1.05 "Cormorant Garamond", serif;
+  font-weight: 400;
+  margin: 14px 0 18px;
+}
+
+.section p {
+  font-size: 11px;
+  line-height: 2;
+  letter-spacing: .035em;
+  max-width: 350px;
+  margin: 0 auto;
+}
+
+.script {
+  font: 32px "Great Vibes", cursive;
+  color: var(--gold);
+}
+
+.dark .script { color: #d7b985; }
+
+/* CUENTA REGRESIVA */
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin: 30px auto 0;
+}
+
+.time { min-width: 58px; }
+
+.time strong {
+  display: block;
+  font: 34px "Cormorant Garamond", serif;
+  font-weight: 400;
+}
+
+.time span {
+  font-size: 8px;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+}
+
+/* GALERÍA */
+
+.gallery-section {
+  background: #f7f0e7;
+  padding-top: 66px;
+  padding-bottom: 72px;
+}
+
+.gallery-intro {
+  font-size: 9px !important;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 25px !important;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 13px;
+  margin: 30px 4px 0;
+  align-items: start;
+}
+
+.gallery-photo {
+  margin: 0;
+  overflow: hidden;
+  background: #e8ddd0;
+  border: 6px solid #fffaf4;
+  box-shadow: 0 8px 22px #4a202018;
+}
+
+.gallery-photo:first-child {
+  grid-row: span 2;
+  transform: rotate(-2deg);
+  margin-top: 25px;
+}
+
+.gallery-photo:nth-child(2) {
+  transform: rotate(1.5deg);
+}
+
+.gallery-photo:nth-child(3) {
+  transform: rotate(-1deg);
+}
+
+.gallery-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 150px;
+  object-fit: cover;
+  aspect-ratio: 4/5;
+}
+
+.gallery-photo:first-child img {
+  aspect-ratio: 3/5;
+}
+
+.gallery-caption {
+  font: italic 19px "Cormorant Garamond", serif;
+  color: var(--wine);
+  margin: 18px 0 0;
+}
+
+.note {
+  font-size: 8px !important;
+  color: var(--muted);
+  margin-top: 22px !important;
+}
+
+/* DETALLES */
+
+.detail-grid {
+  display: grid;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.detail {
+  border: 1px solid #cbb99d;
+  padding: 25px 14px;
+  background: #fffaf4;
+  color: var(--ink);
+}
+
+.detail .symbol {
+  font: 27px "Cormorant Garamond", serif;
+  color: var(--gold);
+}
+
+.detail h3 {
+  font: 22px "Cormorant Garamond", serif;
+  color: var(--wine);
+  font-weight: 500;
+  margin: 10px 0;
+}
+
+.detail p {
+  font-size: 9px;
+  line-height: 1.9;
+}
+
+.detail .smallcaps { color: var(--muted); }
+
+/* CONFIRMACIÓN */
+
+.rsvp-box {
+  background: #f8f2e9;
+  border: 1px solid #cdbb9f;
+  padding: 30px 20px;
+  margin-top: 28px;
+}
+
+.rsvp-box input,
+.rsvp-box select {
+  width: 100%;
+  padding: 13px 12px;
+  margin: 7px 0;
+  border: 1px solid #d8cbbb;
+  background: #fffdf9;
+  color: var(--ink);
+  font: 10px Montserrat, sans-serif;
+  outline: none;
+}
+
+.rsvp-box button {
+  margin-top: 12px;
+  width: 100%;
+  cursor: pointer;
+}
+
+/* UBICACIÓN */
+
+.map-card {
+  margin-top: 26px;
+  padding: 25px;
+  background: #eee5d9;
+  border: 1px solid #d5c4aa;
+}
+
+.map-pin {
+  font-size: 30px;
+  color: var(--wine);
+}
+
+/* PIE */
+
+.footer {
+  background: #3f1721;
+  color: #eee3d7;
+  text-align: center;
+  padding: 38px 20px;
+}
+
+.footer .names-small {
+  font: 34px "Cormorant Garamond", serif;
+}
+
+.footer p {
+  font-size: 8px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  margin: 15px 0 0;
+}
+
+.goldline {
+  height: 1px;
+  width: 60px;
+  background: var(--gold);
+  margin: 18px auto;
+}
+
+.toast {
+  display: none;
+  margin-top: 12px;
+  font-size: 10px;
+  color: var(--wine);
+  line-height: 1.6;
+}
+
+@media(min-width:700px) {
+  body { padding: 30px 0; }
+  .page { border-radius: 3px; }
+  .hero { min-height: 850px; }
+  .section { padding: 90px 55px; }
+}
+</style>
+</head>
+
+<body>
+<main class="page">
+
+  <!-- PORTADA -->
+  <section class="hero" id="inicio">
+    <div class="hero-card">
+
+      <div class="eyebrow">Nos casamos</div>
+
+      <h1 class="names">Sofía</h1>
+      <span class="and">y</span>
+      <h1 class="names">Julián</h1>
+
+      <div class="invite-line">
+        Una historia de amor · Un día para recordar<br>
+        Te invitamos a celebrar con nosotros
+      </div>
+
+      <div class="date">
+        SÁBADO · 18 DE ABRIL
+        <span>2027 · 17:30 HORAS</span>
+      </div>
+
+      <div class="place">
+        Estancia Los Aromos<br>
+        Hudson · Buenos Aires
+      </div>
+
+      <a class="pill" href="#detalles">
+        Descubrir invitación&nbsp; ↗
+      </a>
+
+    </div>
+  </section>
+
+  <!-- BIENVENIDA Y CUENTA REGRESIVA -->
+  <section class="section">
+
+    <span class="script">Un día para recordar</span>
+
+    <h2>¡Nos casamos!</h2>
+
+    <p>
+      Hay momentos que se vuelven inolvidables cuando
+      los compartimos con las personas que queremos.
+      Nos encantaría que seas parte de este capítulo
+      tan especial de nuestra historia.
+    </p>
+
+    <div class="smallcaps" style="margin-top:28px">
+      Faltan
+    </div>
+
+    <div class="countdown" id="countdown">
+
+      <div class="time">
+        <strong id="days">00</strong>
+        <span>Días</span>
+      </div>
+
+      <div class="time">
+        <strong id="hours">00</strong>
+        <span>Horas</span>
+      </div>
+
+      <div class="time">
+        <strong id="minutes">00</strong>
+        <span>Minutos</span>
+      </div>
+
+      <div class="time">
+        <strong id="seconds">00</strong>
+        <span>Segundos</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- GALERÍA DE FOTOS -->
+  <section class="section gallery-section" id="galeria">
+
+    <span class="script">Nuestros recuerdos</span>
+
+    <h2>Galería de fotos</h2>
+
+    <p class="gallery-intro">
+      Pequeños instantes, grandes recuerdos
+    </p>
+
+    <div class="gallery-grid">
+
+      <figure class="gallery-photo">
+        <img
+          src="gallery-hands.jpg"
+          alt="Sofía y Julián tomados de la mano"
+        >
+        <figcaption class="gallery-caption">
+          Siempre de tu mano
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-photo">
+        <img
+          src="gallery-embrace.jpg"
+          alt="Sofía y Julián abrazados"
+        >
+        <figcaption class="gallery-caption">
+          Mi lugar favorito
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-photo">
+        <img
+          src="gallery-sunset.jpg"
+          alt="Sofía y Julián mirando el atardecer"
+        >
+        <figcaption class="gallery-caption">
+          Nuestro para siempre
+        </figcaption>
+      </figure>
+
+    </div>
+
+    <p class="note">
+      Fotos ilustrativas de muestra · Se reemplazan
+      por las fotos reales de cada pareja.
+    </p>
+
+  </section>
+
+  <!-- DETALLES -->
+  <section class="section dark" id="detalles">
+
+    <span class="script">Celebremos juntos</span>
+
+    <h2>Detalles del día</h2>
+
+    <p>
+      Queremos que disfrutes cada momento.
+      Estos son los detalles para acompañarnos.
+    </p>
+
+    <div class="detail-grid">
+
+      <article class="detail">
+        <div class="symbol">♧</div>
+        <div class="smallcaps">17:30 hs</div>
+        <h3>Ceremonia</h3>
+        <p>
+          El comienzo de nuestra nueva aventura.<br>
+          Estancia Los Aromos
+        </p>
+      </article>
+
+      <article class="detail">
+        <div class="symbol">♡</div>
+        <div class="smallcaps">19:00 hs</div>
+        <h3>Recepción</h3>
+        <p>
+          Un brindis para celebrar el amor<br>
+          y compartir algo rico.
+        </p>
+      </article>
+
+      <article class="detail">
+        <div class="symbol">✧</div>
+        <div class="smallcaps">20:30 hs</div>
+        <h3>Fiesta</h3>
+        <p>
+          Música, baile y alegría<br>
+          hasta que termine la noche.
+        </p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- DRESS CODE Y REGALOS -->
+  <section class="section">
+
+    <span class="script">Un detalle especial</span>
+
+    <h2>Dress code</h2>
+
+    <p>
+      Elegante. Nos encantará compartir una celebración
+      con looks que acompañen esta noche especial.
+    </p>
+
+    <h2 style="font-size:32px;margin-top:38px">
+      Regalos
+    </h2>
+
+    <p>
+      Tu presencia es nuestro mejor regalo.
+      Si además deseás hacernos un presente,
+      pronto compartiremos aquí los datos.
+    </p>
+
+  </section>
+
+  <!-- UBICACIÓN -->
+  <section class="section dark" id="ubicacion">
+
+    <span class="script">Cómo llegar</span>
+
+    <h2>Te esperamos</h2>
+
+    <p>
+      Estancia Los Aromos<br>
+      Hudson, Provincia de Buenos Aires
+    </p>
+
+    <div class="map-card">
+
+      <div class="map-pin">⌖</div>
+
+      <p style="color:#4b3a32;margin:8px auto 18px">
+        Guardá la ubicación para llegar sin preocupaciones.
+      </p>
+
+      <a
+        class="pill"
+        target="_blank"
+        rel="noopener"
+        href="https://www.google.com/maps/search/?api=1&query=Estancia+Los+Aromos+Hudson+Buenos+Aires"
+      >
+        Ver ubicación ↗
+      </a>
+
+    </div>
+  </section>
+
+  <!-- RSVP -->
+  <section class="section" id="confirmar">
+
+    <span class="script">Tu respuesta es importante</span>
+
+    <h2>¿Nos acompañás?</h2>
+
+    <p>
+      Por favor, confirmá tu asistencia antes
+      del 28 de marzo de 2027.
+    </p>
+
+    <form class="rsvp-box" id="rsvp">
+
+      <input
+        id="guest"
+        type="text"
+        placeholder="Tu nombre y apellido"
+        required
+      >
+
+      <select id="attendance" required>
+        <option value="">¿Vas a acompañarnos?</option>
+        <option>Sí, ahí estaré</option>
+        <option>Esta vez no podré asistir</option>
+      </select>
+
+      <select id="people">
+        <option value="1">1 persona</option>
+        <option value="2">2 personas</option>
+        <option value="3">3 personas</option>
+        <option value="4">4 personas</option>
+      </select>
+
+      <button class="pill" type="submit">
+        Enviar confirmación ↗
+      </button>
+
+      <div class="toast" id="toast">
+        ¡Gracias! Esta es una plantilla de muestra:
+        conectá el formulario a WhatsApp o a tu
+        sistema RSVP para recibir respuestas.
+      </div>
+
+    </form>
+
+    <p class="note">
+      Plantilla de demostración · Los datos del evento
+      son ficticios y editables.
+    </p>
+
+  </section>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="footer">
+
+    <div class="script">Con amor,</div>
+
+    <div class="names-small">
+      Sofía & Julián
+    </div>
+
+    <div class="goldline"></div>
+
+    <p>
+      18 · 04 · 2027 &nbsp; | &nbsp; Save the Date
+    </p>
+
+  </footer>
+
+</main>
+
+<script>
+const weddingDate = new Date(
+  '2027-04-18T17:30:00-03:00'
+).getTime();
+
+function updateCountdown() {
+
+  const diff = Math.max(
+    0,
+    weddingDate - Date.now()
+  );
+
+  const values = {
+    days: Math.floor(diff / 86400000),
+    hours: Math.floor(diff / 3600000) % 24,
+    minutes: Math.floor(diff / 60000) % 60,
+    seconds: Math.floor(diff / 1000) % 60
+  };
+
+  Object.entries(values).forEach(([id, value]) => {
+    document.getElementById(id).textContent =
+      String(value).padStart(2, '0');
+  });
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+// Confirmación demostrativa
+document.getElementById('rsvp').addEventListener(
+  'submit',
+  function(event) {
+    event.preventDefault();
+    document.getElementById('toast').style.display = 'block';
+  }
+);
+</script>
+
+</body>
+</html>
