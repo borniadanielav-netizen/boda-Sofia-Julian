@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -22,9 +21,13 @@
   --muted: #87766d;
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+}
 
 body {
   margin: 0;
@@ -34,7 +37,9 @@ body {
   font-weight: 300;
 }
 
-button, a { font: inherit; }
+button, a {
+  font: inherit;
+}
 
 .page {
   max-width: 520px;
@@ -44,7 +49,9 @@ button, a { font: inherit; }
   box-shadow: 0 0 50px #39231b12;
 }
 
-/* PORTADA */
+/* =========================
+   PORTADA
+========================= */
 
 .hero {
   min-height: 100svh;
@@ -110,7 +117,8 @@ button, a { font: inherit; }
   pointer-events: none;
 }
 
-.eyebrow, .smallcaps {
+.eyebrow,
+.smallcaps {
   font-size: 9px;
   letter-spacing: .28em;
   text-transform: uppercase;
@@ -185,7 +193,9 @@ button, a { font: inherit; }
   color: var(--wine);
 }
 
-/* SECCIONES */
+/* =========================
+   SECCIONES
+========================= */
 
 .section {
   padding: 74px 28px;
@@ -217,9 +227,13 @@ button, a { font: inherit; }
   color: var(--gold);
 }
 
-.dark .script { color: #d7b985; }
+.dark .script {
+  color: #d7b985;
+}
 
-/* CUENTA REGRESIVA */
+/* =========================
+   CUENTA REGRESIVA
+========================= */
 
 .countdown {
   display: flex;
@@ -228,7 +242,9 @@ button, a { font: inherit; }
   margin: 30px auto 0;
 }
 
-.time { min-width: 58px; }
+.time {
+  min-width: 58px;
+}
 
 .time strong {
   display: block;
@@ -242,7 +258,9 @@ button, a { font: inherit; }
   text-transform: uppercase;
 }
 
-/* GALERÍA */
+/* =========================
+   GALERÍA DE FOTOS
+========================= */
 
 .gallery-section {
   background: #f7f0e7;
@@ -313,7 +331,9 @@ button, a { font: inherit; }
   margin-top: 22px !important;
 }
 
-/* DETALLES */
+/* =========================
+   DETALLES
+========================= */
 
 .detail-grid {
   display: grid;
@@ -345,9 +365,29 @@ button, a { font: inherit; }
   line-height: 1.9;
 }
 
-.detail .smallcaps { color: var(--muted); }
+.detail .smallcaps {
+  color: var(--muted);
+}
 
-/* CONFIRMACIÓN */
+/* =========================
+   UBICACIÓN
+========================= */
+
+.map-card {
+  margin-top: 26px;
+  padding: 25px;
+  background: #eee5d9;
+  border: 1px solid #d5c4aa;
+}
+
+.map-pin {
+  font-size: 30px;
+  color: var(--wine);
+}
+
+/* =========================
+   CONFIRMACIÓN
+========================= */
 
 .rsvp-box {
   background: #f8f2e9;
@@ -374,21 +414,17 @@ button, a { font: inherit; }
   cursor: pointer;
 }
 
-/* UBICACIÓN */
-
-.map-card {
-  margin-top: 26px;
-  padding: 25px;
-  background: #eee5d9;
-  border: 1px solid #d5c4aa;
-}
-
-.map-pin {
-  font-size: 30px;
+.toast {
+  display: none;
+  margin-top: 12px;
+  font-size: 10px;
   color: var(--wine);
+  line-height: 1.6;
 }
 
-/* PIE */
+/* =========================
+   PIE DE PÁGINA
+========================= */
 
 .footer {
   background: #3f1721;
@@ -415,329 +451,388 @@ button, a { font: inherit; }
   margin: 18px auto;
 }
 
-.toast {
-  display: none;
-  margin-top: 12px;
-  font-size: 10px;
-  color: var(--wine);
-  line-height: 1.6;
-}
+/* =========================
+   RESPONSIVE
+========================= */
 
-@media(min-width:700px) {
-  body { padding: 30px 0; }
-  .page { border-radius: 3px; }
-  .hero { min-height: 850px; }
-  .section { padding: 90px 55px; }
+@media (min-width: 700px) {
+  body {
+    padding: 30px 0;
+  }
+
+  .page {
+    border-radius: 3px;
+  }
+
+  .hero {
+    min-height: 850px;
+  }
+
+  .section {
+    padding: 90px 55px;
+  }
 }
 </style>
 </head>
 
 <body>
+
 <main class="page">
 
-  <!-- PORTADA -->
-  <section class="hero" id="inicio">
-    <div class="hero-card">
+<!-- PORTADA -->
 
-      <div class="eyebrow">Nos casamos</div>
+<section class="hero" id="inicio">
 
-      <h1 class="names">Sofía</h1>
-      <span class="and">y</span>
-      <h1 class="names">Julián</h1>
+  <div class="hero-card">
 
-      <div class="invite-line">
-        Una historia de amor · Un día para recordar<br>
-        Te invitamos a celebrar con nosotros
-      </div>
+    <div class="eyebrow">Nos casamos</div>
 
-      <div class="date">
-        SÁBADO · 18 DE ABRIL
-        <span>2027 · 17:30 HORAS</span>
-      </div>
+    <h1 class="names">Sofía</h1>
 
-      <div class="place">
-        Estancia Los Aromos<br>
-        Hudson · Buenos Aires
-      </div>
+    <span class="and">y</span>
 
-      <a class="pill" href="#detalles">
-        Descubrir invitación&nbsp; ↗
-      </a>
+    <h1 class="names">Julián</h1>
 
-    </div>
-  </section>
-
-  <!-- BIENVENIDA Y CUENTA REGRESIVA -->
-  <section class="section">
-
-    <span class="script">Un día para recordar</span>
-
-    <h2>¡Nos casamos!</h2>
-
-    <p>
-      Hay momentos que se vuelven inolvidables cuando
-      los compartimos con las personas que queremos.
-      Nos encantaría que seas parte de este capítulo
-      tan especial de nuestra historia.
-    </p>
-
-    <div class="smallcaps" style="margin-top:28px">
-      Faltan
+    <div class="invite-line">
+      Una historia de amor · Un día para recordar<br>
+      Te invitamos a celebrar con nosotros
     </div>
 
-    <div class="countdown" id="countdown">
-
-      <div class="time">
-        <strong id="days">00</strong>
-        <span>Días</span>
-      </div>
-
-      <div class="time">
-        <strong id="hours">00</strong>
-        <span>Horas</span>
-      </div>
-
-      <div class="time">
-        <strong id="minutes">00</strong>
-        <span>Minutos</span>
-      </div>
-
-      <div class="time">
-        <strong id="seconds">00</strong>
-        <span>Segundos</span>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- GALERÍA DE FOTOS -->
-  <section class="section gallery-section" id="galeria">
-
-    <span class="script">Nuestros recuerdos</span>
-
-    <h2>Galería de fotos</h2>
-
-    <p class="gallery-intro">
-      Pequeños instantes, grandes recuerdos
-    </p>
-
-    <div class="gallery-grid">
-
-      <figure class="gallery-photo">
-        <img
-          src="gallery-hands.jpg"
-          alt="Sofía y Julián tomados de la mano"
-        >
-        <figcaption class="gallery-caption">
-          Siempre de tu mano
-        </figcaption>
-      </figure>
-
-      <figure class="gallery-photo">
-        <img
-          src="gallery-embrace.jpg"
-          alt="Sofía y Julián abrazados"
-        >
-        <figcaption class="gallery-caption">
-          Mi lugar favorito
-        </figcaption>
-      </figure>
-
-      <figure class="gallery-photo">
-        <img
-          src="gallery-sunset.jpg"
-          alt="Sofía y Julián mirando el atardecer"
-        >
-        <figcaption class="gallery-caption">
-          Nuestro para siempre
-        </figcaption>
-      </figure>
-
+    <div class="date">
+      SÁBADO · 18 DE ABRIL
+      <span>2027 · 17:30 HORAS</span>
     </div>
 
-    <p class="note">
-      Fotos ilustrativas de muestra · Se reemplazan
-      por las fotos reales de cada pareja.
-    </p>
-
-  </section>
-
-  <!-- DETALLES -->
-  <section class="section dark" id="detalles">
-
-    <span class="script">Celebremos juntos</span>
-
-    <h2>Detalles del día</h2>
-
-    <p>
-      Queremos que disfrutes cada momento.
-      Estos son los detalles para acompañarnos.
-    </p>
-
-    <div class="detail-grid">
-
-      <article class="detail">
-        <div class="symbol">♧</div>
-        <div class="smallcaps">17:30 hs</div>
-        <h3>Ceremonia</h3>
-        <p>
-          El comienzo de nuestra nueva aventura.<br>
-          Estancia Los Aromos
-        </p>
-      </article>
-
-      <article class="detail">
-        <div class="symbol">♡</div>
-        <div class="smallcaps">19:00 hs</div>
-        <h3>Recepción</h3>
-        <p>
-          Un brindis para celebrar el amor<br>
-          y compartir algo rico.
-        </p>
-      </article>
-
-      <article class="detail">
-        <div class="symbol">✧</div>
-        <div class="smallcaps">20:30 hs</div>
-        <h3>Fiesta</h3>
-        <p>
-          Música, baile y alegría<br>
-          hasta que termine la noche.
-        </p>
-      </article>
-
-    </div>
-  </section>
-
-  <!-- DRESS CODE Y REGALOS -->
-  <section class="section">
-
-    <span class="script">Un detalle especial</span>
-
-    <h2>Dress code</h2>
-
-    <p>
-      Elegante. Nos encantará compartir una celebración
-      con looks que acompañen esta noche especial.
-    </p>
-
-    <h2 style="font-size:32px;margin-top:38px">
-      Regalos
-    </h2>
-
-    <p>
-      Tu presencia es nuestro mejor regalo.
-      Si además deseás hacernos un presente,
-      pronto compartiremos aquí los datos.
-    </p>
-
-  </section>
-
-  <!-- UBICACIÓN -->
-  <section class="section dark" id="ubicacion">
-
-    <span class="script">Cómo llegar</span>
-
-    <h2>Te esperamos</h2>
-
-    <p>
+    <div class="place">
       Estancia Los Aromos<br>
-      Hudson, Provincia de Buenos Aires
-    </p>
+      Hudson · Buenos Aires
+    </div>
 
-    <div class="map-card">
+    <a class="pill" href="#detalles">
+      Descubrir invitación ↗
+    </a>
 
-      <div class="map-pin">⌖</div>
+  </div>
 
-      <p style="color:#4b3a32;margin:8px auto 18px">
-        Guardá la ubicación para llegar sin preocupaciones.
+</section>
+
+<!-- BIENVENIDA Y CUENTA REGRESIVA -->
+
+<section class="section">
+
+  <span class="script">Un día para recordar</span>
+
+  <h2>¡Nos casamos!</h2>
+
+  <p>
+    Hay momentos que se vuelven inolvidables cuando
+    los compartimos con las personas que queremos.
+    Nos encantaría que seas parte de este capítulo
+    tan especial de nuestra historia.
+  </p>
+
+  <div class="smallcaps" style="margin-top:28px">
+    Faltan
+  </div>
+
+  <div class="countdown">
+
+    <div class="time">
+      <strong id="days">00</strong>
+      <span>Días</span>
+    </div>
+
+    <div class="time">
+      <strong id="hours">00</strong>
+      <span>Horas</span>
+    </div>
+
+    <div class="time">
+      <strong id="minutes">00</strong>
+      <span>Minutos</span>
+    </div>
+
+    <div class="time">
+      <strong id="seconds">00</strong>
+      <span>Segundos</span>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- GALERÍA DE FOTOS -->
+
+<section class="section gallery-section" id="galeria">
+
+  <span class="script">Nuestros recuerdos</span>
+
+  <h2>Galería de fotos</h2>
+
+  <p class="gallery-intro">
+    Pequeños instantes, grandes recuerdos
+  </p>
+
+  <div class="gallery-grid">
+
+    <figure class="gallery-photo">
+
+      <img
+        src="descarga%20(1).jpg"
+        alt="Sofía y Julián juntos"
+        loading="lazy"
+      >
+
+      <figcaption class="gallery-caption">
+        Siempre de tu mano
+      </figcaption>
+
+    </figure>
+
+    <figure class="gallery-photo">
+
+      <img
+        src="descarga%20(15).jpg"
+        alt="Sofía y Julián abrazados"
+        loading="lazy"
+      >
+
+      <figcaption class="gallery-caption">
+        Mi lugar favorito
+      </figcaption>
+
+    </figure>
+
+    <figure class="gallery-photo">
+
+      <img
+        src="descarga%20(16).jpg"
+        alt="Sofía y Julián compartiendo un momento"
+        loading="lazy"
+      >
+
+      <figcaption class="gallery-caption">
+        Nuestro para siempre
+      </figcaption>
+
+    </figure>
+
+  </div>
+
+  <p class="note">
+    Cada recuerdo cuenta nuestra historia.
+  </p>
+
+</section>
+
+<!-- DETALLES DEL EVENTO -->
+
+<section class="section dark" id="detalles">
+
+  <span class="script">Celebremos juntos</span>
+
+  <h2>Detalles del día</h2>
+
+  <p>
+    Queremos que disfrutes cada momento.
+    Estos son los detalles para acompañarnos.
+  </p>
+
+  <div class="detail-grid">
+
+    <article class="detail">
+
+      <div class="symbol">♧</div>
+
+      <div class="smallcaps">17:30 hs</div>
+
+      <h3>Ceremonia</h3>
+
+      <p>
+        El comienzo de nuestra nueva aventura.<br>
+        Estancia Los Aromos
       </p>
 
-      <a
-        class="pill"
-        target="_blank"
-        rel="noopener"
-        href="https://www.google.com/maps/search/?api=1&query=Estancia+Los+Aromos+Hudson+Buenos+Aires"
-      >
-        Ver ubicación ↗
-      </a>
+    </article>
 
+    <article class="detail">
+
+      <div class="symbol">♡</div>
+
+      <div class="smallcaps">19:00 hs</div>
+
+      <h3>Recepción</h3>
+
+      <p>
+        Un brindis para celebrar el amor
+        y compartir algo rico.
+      </p>
+
+    </article>
+
+    <article class="detail">
+
+      <div class="symbol">✧</div>
+
+      <div class="smallcaps">20:30 hs</div>
+
+      <h3>Fiesta</h3>
+
+      <p>
+        Música, baile y alegría
+        hasta que termine la noche.
+      </p>
+
+    </article>
+
+  </div>
+
+</section>
+
+<!-- DRESS CODE Y REGALOS -->
+
+<section class="section">
+
+  <span class="script">Un detalle especial</span>
+
+  <h2>Dress code</h2>
+
+  <p>
+    Elegante. Nos encantará compartir una celebración
+    con looks que acompañen esta noche especial.
+  </p>
+
+  <h2 style="font-size:32px;margin-top:38px">
+    Regalos
+  </h2>
+
+  <p>
+    Tu presencia es nuestro mejor regalo.
+    Si además deseás hacernos un presente,
+    pronto compartiremos aquí los datos.
+  </p>
+
+</section>
+
+<!-- UBICACIÓN -->
+
+<section class="section dark" id="ubicacion">
+
+  <span class="script">Cómo llegar</span>
+
+  <h2>Te esperamos</h2>
+
+  <p>
+    Estancia Los Aromos<br>
+    Hudson, Provincia de Buenos Aires
+  </p>
+
+  <div class="map-card">
+
+    <div class="map-pin">⌖</div>
+
+    <p style="color:#4b3a32;margin:8px auto 18px">
+      Guardá la ubicación para llegar sin preocupaciones.
+    </p>
+
+    <a
+      class="pill"
+      target="_blank"
+      rel="noopener"
+      href="https://www.google.com/maps/search/?api=1&query=Estancia+Los+Aromos+Hudson+Buenos+Aires"
+    >
+      Ver ubicación ↗
+    </a>
+
+  </div>
+
+</section>
+
+<!-- CONFIRMACIÓN -->
+
+<section class="section" id="confirmar">
+
+  <span class="script">Tu respuesta es importante</span>
+
+  <h2>¿Nos acompañás?</h2>
+
+  <p>
+    Por favor, confirmá tu asistencia antes
+    del 28 de marzo de 2027.
+  </p>
+
+  <form class="rsvp-box" id="rsvp">
+
+    <input
+      id="guest"
+      type="text"
+      placeholder="Tu nombre y apellido"
+      required
+    >
+
+    <select id="attendance" required>
+
+      <option value="">
+        ¿Vas a acompañarnos?
+      </option>
+
+      <option>Sí, ahí estaré</option>
+
+      <option>Esta vez no podré asistir</option>
+
+    </select>
+
+    <select id="people">
+
+      <option value="1">1 persona</option>
+      <option value="2">2 personas</option>
+      <option value="3">3 personas</option>
+      <option value="4">4 personas</option>
+
+    </select>
+
+    <button class="pill" type="submit">
+      Enviar confirmación ↗
+    </button>
+
+    <div class="toast" id="toast">
+      ¡Gracias! Esta es una plantilla de muestra.
+      El formulario todavía no está conectado
+      para recibir respuestas.
     </div>
-  </section>
 
-  <!-- RSVP -->
-  <section class="section" id="confirmar">
+  </form>
 
-    <span class="script">Tu respuesta es importante</span>
+  <p class="note">
+    Plantilla de demostración · Datos ficticios y editables.
+  </p>
 
-    <h2>¿Nos acompañás?</h2>
+</section>
 
-    <p>
-      Por favor, confirmá tu asistencia antes
-      del 28 de marzo de 2027.
-    </p>
+<!-- PIE DE PÁGINA -->
 
-    <form class="rsvp-box" id="rsvp">
+<footer class="footer">
 
-      <input
-        id="guest"
-        type="text"
-        placeholder="Tu nombre y apellido"
-        required
-      >
+  <div class="script">Con amor,</div>
 
-      <select id="attendance" required>
-        <option value="">¿Vas a acompañarnos?</option>
-        <option>Sí, ahí estaré</option>
-        <option>Esta vez no podré asistir</option>
-      </select>
+  <div class="names-small">
+    Sofía & Julián
+  </div>
 
-      <select id="people">
-        <option value="1">1 persona</option>
-        <option value="2">2 personas</option>
-        <option value="3">3 personas</option>
-        <option value="4">4 personas</option>
-      </select>
+  <div class="goldline"></div>
 
-      <button class="pill" type="submit">
-        Enviar confirmación ↗
-      </button>
+  <p>
+    18 · 04 · 2027 &nbsp; | &nbsp; Save the Date
+  </p>
 
-      <div class="toast" id="toast">
-        ¡Gracias! Esta es una plantilla de muestra:
-        conectá el formulario a WhatsApp o a tu
-        sistema RSVP para recibir respuestas.
-      </div>
-
-    </form>
-
-    <p class="note">
-      Plantilla de demostración · Los datos del evento
-      son ficticios y editables.
-    </p>
-
-  </section>
-
-  <!-- PIE DE PÁGINA -->
-  <footer class="footer">
-
-    <div class="script">Con amor,</div>
-
-    <div class="names-small">
-      Sofía & Julián
-    </div>
-
-    <div class="goldline"></div>
-
-    <p>
-      18 · 04 · 2027 &nbsp; | &nbsp; Save the Date
-    </p>
-
-  </footer>
+</footer>
 
 </main>
 
 <script>
+
+// CUENTA REGRESIVA
+
 const weddingDate = new Date(
   '2027-04-18T17:30:00-03:00'
 ).getTime();
@@ -757,22 +852,31 @@ function updateCountdown() {
   };
 
   Object.entries(values).forEach(([id, value]) => {
+
     document.getElementById(id).textContent =
       String(value).padStart(2, '0');
+
   });
+
 }
 
 updateCountdown();
 setInterval(updateCountdown, 1000);
 
-// Confirmación demostrativa
+
+// CONFIRMACIÓN DEMOSTRATIVA
+
 document.getElementById('rsvp').addEventListener(
   'submit',
   function(event) {
+
     event.preventDefault();
+
     document.getElementById('toast').style.display = 'block';
+
   }
 );
+
 </script>
 
 </body>
